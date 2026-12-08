@@ -51,8 +51,8 @@ let score = JSON.parse(localStorage.getItem('score')) || {
                 document.querySelector('.js-result').innerHTML = rs;
 
                 document.querySelector('.js-moves').innerHTML = `You
-                <img src="images/${playerM}-emoji.png" class="move-icon">
-                <img src="images/${cm}-emoji.png" class="move-icon">
+                <img src="${playerM}-emoji.png" class="move-icon">
+                <img src="${cm}-emoji.png" class="move-icon">
                 Computer`;
                 
             }
