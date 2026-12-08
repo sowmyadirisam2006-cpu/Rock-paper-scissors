@@ -12,17 +12,17 @@ let score = JSON.parse(localStorage.getItem('score')) || {
                 if(playerM === 'Scissor'){
                     if(cm === 'rock'){
                         rs ='You lose';
-                    }else if(cm === 'Paper'){
+                    }else if(cm === 'paper'){
                         rs = 'You win';
                     }else if(cm === 'Scissor'){
                         rs = 'Tie';
                     }
 
                 }
-                else if(playerM === 'Paper'){
+                else if(playerM === 'paper'){
                     if(cm === 'rock'){
                         rs ='You win';
-                    }else if(cm === 'Paper'){
+                    }else if(cm === 'paper'){
                         rs = 'Tie';
                     }else if(cm === 'Scissor'){
                         rs = 'You lose';
@@ -31,7 +31,7 @@ let score = JSON.parse(localStorage.getItem('score')) || {
                 else if(playerM === 'rock'){
                     if(cm === 'rock'){
                         rs ='Tie';
-                    }else if(cm === 'Paper'){
+                    }else if(cm === 'paper'){
                         rs = 'You lose';
                     }else if(cm === 'Scissor'){
                         rs = 'You win';
@@ -69,7 +69,7 @@ let score = JSON.parse(localStorage.getItem('score')) || {
                     cm = 'rock';
                 }
                 else if(rn >= 1/3 && rn < 2/3){
-                    cm = 'Paper';
+                    cm = 'paper';
                 }
                 else if(rn >= 2/3 && rn < 1){
                     cm = 'Scissor';
